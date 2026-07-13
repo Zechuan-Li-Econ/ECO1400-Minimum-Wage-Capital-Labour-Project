@@ -1,0 +1,2 @@
+"figure_id","analytical_question","chart_family","chart_type","quantiles","interval","palette_policy","source_sha256","output_file"
+"Figure 8","Do strictly pre-policy DID effects differ across conditional capital-intensity quantiles after controlling for year effects?","Uncertainty and benchmark","three-panel quantile dot-and-interval plot","0.10-0.90 in 0.10 increments","95% rqpd bootstrap interval; 200 replications","single-root blue plus neutral zero reference","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72","figure_08_improved_panel_quantiles.png"

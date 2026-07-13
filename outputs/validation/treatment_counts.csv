@@ -1,0 +1,5 @@
+"variable","treated_firms","control_firms","missing_firms"
+"treat_1",242,1755,56
+"treat_2_historical",332,1721,0
+"treat_2",276,1721,56
+"treat_3",100,1953,0

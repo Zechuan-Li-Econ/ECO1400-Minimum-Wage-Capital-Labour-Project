@@ -1,0 +1,8 @@
+"test","status"
+"three models each export nine quantiles","PASS"
+"quantile coefficient table has no missing estimates","PASS"
+"confidence interval endpoints are ordered","PASS"
+"model p-values are valid probabilities","PASS"
+"historical model samples match expected counts","PASS"
+"all legacy 95 percent intervals contain zero","PASS"
+"every quantile row records the frozen source hash","PASS"

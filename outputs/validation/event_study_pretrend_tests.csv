@@ -1,0 +1,4 @@
+"terms_tested","restrictions","f_statistic","numerator_df","denominator_df","p_value","model_id","treatment","null_hypothesis","source_sha256"
+"event_1994;event_1995;event_1996;event_1997",4,1.12426393106522,4,1498,0.343340904522005,"event_study_lowwage","Low-wage firms","1994-1997 treatment interactions jointly equal zero; 1998 reference","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72"
+"event_1994;event_1995;event_1996;event_1997",4,1.40449094269975,4,1498,0.230126759659335,"event_study_parttime","High part-time exposure","1994-1997 treatment interactions jointly equal zero; 1998 reference","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72"
+"event_1994;event_1995;event_1996;event_1997",4,1.52430375356171,4,2052,0.192444492932437,"event_study_industry","Retail or hospitality","1994-1997 treatment interactions jointly equal zero; 1998 reference","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72"

@@ -1,0 +1,2 @@
+"figure_id","analytical_question","chart_family","chart_type","reference_year","transition_year","interval","palette_policy","source_sha256","output_file"
+"Figure 6","Do treated and comparison firms show differential pre-policy trends or post-policy changes?","Uncertainty and benchmark","three-panel dot-and-interval event study",1998,1999,"95% firm-clustered confidence interval","single-root blue; orange transition marker; neutrals","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72","figure_06_event_study_prepolicy.png"

@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-07-13T00:00:00Z",
+  "generator": "code/14_generate_final_report.py",
+  "author": "Zechuan Li",
+  "inputs": {
+    "outputs/tables/baseline_key_results.csv": "108735466c9b2ee471e0bcf37c506612e3aa3658ec310619abf93e78efe46ebf",
+    "outputs/tables/improved_did_key_results.csv": "b1b1f19900ddc841718d64c9ad6c12c006fa4ef2d216814d5c8a3988f60b4995",
+    "outputs/models/event_study_coefficients.csv": "88562cdf36384d3dfad972fc70bd2458f783979f323291df14cc617a40860401",
+    "outputs/models/robustness_coefficients.csv": "2b8d8186333033d263e22db861e06b67b601e23681b3a03d9c849fdc8cbb26db",
+    "outputs/models/improved_panel_quantile_coefficients.csv": "c7cfa43e1202532e6be8d6c5a9c07bd15a1282b8e6555b522cc0881ea2364f1a",
+    "outputs/validation/event_study_pretrend_tests.csv": "98bb692aaa6ebf94993d31e85f87468dc32e304f6da8914d55e30f6f2e87e102"
+  },
+  "outputs": {
+    "outputs/tables/final_primary_results.csv": "4f4e108acb8cef690f45f2bf7f2677dedadd2bb1d9f6018e1e31f5296d0118d9",
+    "outputs/tables/final_replication_audit.csv": "a6a9ce93c75da05ab7d4b43267b1f757758481e53e5080253b0e10312f8e8321",
+    "outputs/tables/final_robustness_selected.csv": "259f1d4b31417a6ca91980132dcf132889326c65632734de35e813b2af648c8c",
+    "outputs/tables/final_quantile_summary.csv": "c8bf62f83fe800f76eb153a2ae0b24860c76b786425c3dad44c7d717f869c6c9",
+    "report/paper.md": "d0efa56599406424ba500a27741bc4432fa8185368ff316b5f18a94c5715608a",
+    "report/artifact.json": "996dbf7cd63624576f81817a7e3a8be40fe2555050cc1c45d59fee0fdc30a039",
+    "report/output/pdf/minimum_wage_capital_labour_report.pdf": "f8a428c2a92d04a99ef18bbac8a02e76bcdc4f01503addfde19e8eadd0e768cc",
+    "report/paper.html": "0a653fd9ea98070ca83af95422a4893f55c80fd2e05c9b0a036aa23ba4d86cd6"
+  },
+  "html_builder": "Data Analytics canonical portable artifact builder",
+  "html_input": "report/artifact.json"
+}

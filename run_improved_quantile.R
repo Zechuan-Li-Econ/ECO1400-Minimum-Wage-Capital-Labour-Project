@@ -1,0 +1,25 @@
+# Slow Phase 6 panel-quantile models with year effects and pre-policy treatment.
+
+arguments <- commandArgs(trailingOnly = FALSE)
+file_argument <- grep("^--file=", arguments, value = TRUE)
+if (length(file_argument) != 1L) stop("Execute this file with Rscript.", call. = FALSE)
+script_path <- sub("^--file=", "", file_argument[[1L]])
+project_root <- normalizePath(dirname(script_path), winslash = "/", mustWork = TRUE)
+local_library <- Sys.getenv("ECO1400_R_LIBRARY", unset = file.path(project_root, "environment", "R-library"))
+if (dir.exists(local_library)) .libPaths(c(normalizePath(local_library, winslash = "/"), .libPaths()))
+
+source(file.path(project_root, "code", "00_config.R"), encoding = "UTF-8")
+source(file.path(project_root, "code", "12_run_improved_panel_quantiles.R"), encoding = "UTF-8")
+source(file.path(project_root, "code", "13_generate_improved_quantile_figure.R"), encoding = "UTF-8")
+source(file.path(project_root, "tests", "test_improved_quantile_results.R"), encoding = "UTF-8")
+config <- project_config(project_root)
+path <- file.path(config$paths$processed_dir, "fame_analysis_improved.csv")
+assert_pipeline(file.exists(path), "Run run_all.R before the improved panel-quantile module.")
+data <- read.csv(path, stringsAsFactors = FALSE, check.names = FALSE)
+
+message("Running three improved rqpd models with year effects and 200 bootstrap replications each.")
+result <- run_improved_panel_quantiles(data, config, bootstrap_replications = 200L, base_seed = 2400L)
+figure_path <- generate_improved_quantile_figure(result, config)
+tests <- run_improved_quantile_tests(result, config)
+message("Improved panel-quantile tests passed: ", sum(tests$status == "PASS"), "/", nrow(tests))
+message("Improved panel-quantile figure: ", figure_path)

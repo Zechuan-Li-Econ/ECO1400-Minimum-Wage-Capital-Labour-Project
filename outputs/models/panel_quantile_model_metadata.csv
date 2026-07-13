@@ -1,0 +1,4 @@
+"model_id","formula","estimator","year_fixed_effects","bootstrap_method","bootstrap_replications","seed","elapsed_seconds"
+"panel_quantile_did1","ln_caplab ~ did1 + unionmem + female + ptwk | id","rqpd penalized fixed effects (pfe)",FALSE,"rqpd default weighted xy bootstrap",200,1400,185.09
+"panel_quantile_did2_historical","ln_caplab ~ did2_historical + unionmem + female + ptwk | id","rqpd penalized fixed effects (pfe)",FALSE,"rqpd default weighted xy bootstrap",200,1401,193.14
+"panel_quantile_did3","ln_caplab ~ did3 + unionmem + female + ptwk | id","rqpd penalized fixed effects (pfe)",FALSE,"rqpd default weighted xy bootstrap",200,1402,179.44

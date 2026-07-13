@@ -1,0 +1,50 @@
+# R session and IDE files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Quarto and rendered intermediates
+.quarto/
+*_cache/
+*_files/
+report/.quarto/
+report/*.aux
+report/*.bbl
+report/*.bcf
+report/*.blg
+report/*.log
+report/*.out
+report/*.run.xml
+report/*.tex
+
+# Dependency libraries and caches
+renv/library/
+renv/staging/
+renv/local/
+environment/R-library/
+__pycache__/
+*.pyc
+dist/
+
+# Licensed/private source data
+data/private/*
+!data/private/README.md
+
+# Potentially restricted firm-level processed data
+data/processed/*.csv
+data/processed/*.dta
+data/processed/*.parquet
+data/processed/*.rds
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+~$*
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example

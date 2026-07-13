@@ -1,0 +1,8 @@
+"test","status"
+"three improved models each export nine quantiles","PASS"
+"all models include explicit year fixed effects","PASS"
+"all models exclude the 1999 transition year","PASS"
+"all estimates and uncertainty fields are complete","PASS"
+"confidence intervals and adjusted p-values are valid","PASS"
+"model formulas contain factor year","PASS"
+"all rows record rqpd 0.6 and the frozen source hash","PASS"

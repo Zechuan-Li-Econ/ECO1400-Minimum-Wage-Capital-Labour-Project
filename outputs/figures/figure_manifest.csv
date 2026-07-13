@@ -1,0 +1,3 @@
+"figure_id","analytical_question","chart_family","chart_type","filter","observations","palette_policy","source_sha256","output_file"
+"Figure 1","How is the wage variable distributed below the original display cutoff?","Distribution","histogram","avwage < 100",13566,"single-root blue plus neutrals","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72","figure_01_average_wage_histogram.png"
+"Figure 2","How is the 1999 part-time exposure variable distributed relative to the 30% threshold?","Distribution","histogram","year == 1999",1997,"single-root blue plus neutrals","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72","figure_02_part_time_share_1999_histogram.png"

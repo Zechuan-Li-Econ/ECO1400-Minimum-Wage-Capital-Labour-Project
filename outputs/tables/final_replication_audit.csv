@@ -1,0 +1,5 @@
+specification,estimate,std_error,p_value,observations,firms,treatment_version
+Historical low-wage DID,-0.00793384652914872,0.0537007853975178,0.882561525414914,13499,1997,historical
+Historical part-time DID (bug),-0.000841398392332601,0.0577617645807573,0.988379280721164,13745,2053,historical_bug
+Corrected part-time DID,-0.0106282668112692,0.0611416981255897,0.862016624193698,13499,1997,corrected_missing_preserved
+Historical retail/hospitality DID,-0.191240461938872,0.0810449453021895,0.0183836735063137,13745,2053,historical

@@ -1,0 +1,7 @@
+"step","rows","firms","rows_removed_from_source"
+"frozen_source",13745,2053,0
+"valid_core_analysis_fields",13745,2053,0
+"treatment_1_complete_case",13499,1997,246
+"treatment_2_historical_case",13745,2053,0
+"treatment_2_corrected_complete_case",13499,1997,246
+"treatment_3_complete_case",13745,2053,0

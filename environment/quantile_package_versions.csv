@@ -1,0 +1,6 @@
+"package","version","source","sha256"
+"SparseM","1.84.2","https://cran.r-project.org/src/contrib/SparseM_1.84-2.tar.gz","2580fdbb8679e76c92b9f0c5bd9bb503c4cb6a750ef6ae96595441690ce98665"
+"MatrixModels","0.5.4","https://cran.r-project.org/src/contrib/MatrixModels_0.5-4.tar.gz","f57af9e0a35a3fea77790e46846482c6c7de0d0ea1996a995a5924f2d41cf33c"
+"Formula","1.2.5","https://cran.r-project.org/src/contrib/Formula_1.2-5.tar.gz","86254674600d64e18b65d52f42d7ebfc217c8e1945cb63ac06da22cbf04d355c"
+"quantreg","6.1","https://cran.r-project.org/src/contrib/quantreg_6.1.tar.gz","f42292c5ab25a15f39295b93391deafef192fe09eefde563399a64eba7e0169a"
+"rqpd","0.6","https://R-Forge.R-project.org/src/contrib/rqpd_0.6.tar.gz","445655d18da37773d321990a0bf17a42f1bad438674e5bad90788b699ead3886"

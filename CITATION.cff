@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this independent replication and extension, please cite it using the metadata below."
+title: "Minimum Wages and Firms' Capital-Labour Decisions: Independent Replication and Methodological Extension"
+type: software
+license: MIT
+authors:
+  - family-names: Li
+    given-names: Zechuan
+version: 0.8.0
+date-released: 2026-07-13
+repository-code: "https://github.com/Zechuan-Li-Econ/ECO1400-Minimum-Wage-Capital-Labour-Project"
+abstract: >-
+  A reproducible independent replication and methodological extension of an
+  ECO1400 econometrics project studying the effect of the UK National Minimum
+  Wage on firms' capital-labour decisions.
+keywords:
+  - minimum wage
+  - difference-in-differences
+  - panel data
+  - quantile regression
+  - firm investment

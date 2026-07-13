@@ -1,0 +1,7 @@
+"test","status"
+"all printed benchmark coefficients and standard errors reproduced","PASS"
+"historical low-wage sample count reproduced","PASS"
+"historical full-sample count reproduced","PASS"
+"all fixed-effects models use firm clustering","PASS"
+"corrected treatment-2 model is separately labeled","PASS"
+"every coefficient records the frozen source hash","PASS"

@@ -1,0 +1,4 @@
+treatment,quantiles,min_p_value,min_bh_p_value,intervals_containing_zero,bootstrap_replications,firms
+Low-wage firms,9,0.168633368408312,0.464273805438772,9,200,1499
+High part-time exposure,9,0.0554205428362677,0.364957350821855,9,200,1499
+Retail or hospitality,9,0.0553739195657732,0.364957350821855,9,200,2053

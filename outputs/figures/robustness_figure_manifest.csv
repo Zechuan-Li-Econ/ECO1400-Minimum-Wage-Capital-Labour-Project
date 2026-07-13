@@ -1,0 +1,2 @@
+"figure_id","analytical_question","chart_family","chart_type","estimates","interval","palette_policy","source_sha256","output_file"
+"Figure 7","How stable are the preferred DID estimates across treatment, sample, outcome, control, and placebo choices?","Uncertainty and benchmark","three-panel horizontal coefficient plot",29,"95% firm-clustered confidence interval","blue robustness estimates; orange primary estimate; neutral zero reference","bdb743e0f0a16caeb58d26eaceda5f30a96d0499e26d0a05b7d213642a1bbf72","figure_07_robustness_matrix.png"

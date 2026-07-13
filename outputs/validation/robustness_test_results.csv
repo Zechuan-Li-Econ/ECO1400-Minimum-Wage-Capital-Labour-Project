@@ -1,0 +1,8 @@
+"test","status"
+"robustness matrix exports 29 named specifications","PASS"
+"primary estimates exactly match Phase 5 models","PASS"
+"all confidence intervals and p-values are valid","PASS"
+"all three placebo models end in 1998","PASS"
+"balanced-panel models use fewer firms than primary models","PASS"
+"BH-adjusted p-values are valid","PASS"
+"all model metadata records the source hash","PASS"

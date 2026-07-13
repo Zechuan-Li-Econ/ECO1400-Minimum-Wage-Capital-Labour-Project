@@ -1,0 +1,4 @@
+"treatment","treated_firms","control_firms","excluded_firms","eligible_firms"
+"treat_lowwage_pre",187,1312,554,1499
+"treat_parttime_pre",180,1319,554,1499
+"treat_industry_pre",100,1953,0,2053
